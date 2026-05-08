@@ -1,0 +1,580 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 50;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		DE9471D72FADAFCD008D5A40 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = DE9471D62FADAFCD008D5A40 /* AppDelegate.m */; };
+		DE9471DA2FADAFCD008D5A40 /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = DE9471D92FADAFCD008D5A40 /* ViewController.m */; };
+		DE9471DC2FADAFD0008D5A40 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DE9471DB2FADAFD0008D5A40 /* Assets.xcassets */; };
+		DE9471DF2FADAFD0008D5A40 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = DE9471DD2FADAFD0008D5A40 /* Main.storyboard */; };
+		DE9471E22FADAFD0008D5A40 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = DE9471E12FADAFD0008D5A40 /* main.m */; };
+		DE9471ED2FADAFD0008D5A40 /* pgEDRAgentTests.m in Sources */ = {isa = PBXBuildFile; fileRef = DE9471EC2FADAFD0008D5A40 /* pgEDRAgentTests.m */; };
+		DE9471F82FADAFD0008D5A40 /* pgEDRAgentUITests.m in Sources */ = {isa = PBXBuildFile; fileRef = DE9471F72FADAFD0008D5A40 /* pgEDRAgentUITests.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		DE9471E92FADAFD0008D5A40 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DE9471CA2FADAFCD008D5A40 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DE9471D12FADAFCD008D5A40;
+			remoteInfo = pgEDRAgent;
+		};
+		DE9471F42FADAFD0008D5A40 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DE9471CA2FADAFCD008D5A40 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DE9471D12FADAFCD008D5A40;
+			remoteInfo = pgEDRAgent;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		DE9471D22FADAFCD008D5A40 /* pgEDRAgent.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = pgEDRAgent.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DE9471D52FADAFCD008D5A40 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
+		DE9471D62FADAFCD008D5A40 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+		DE9471D82FADAFCD008D5A40 /* ViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ViewController.h; sourceTree = "<group>"; };
+		DE9471D92FADAFCD008D5A40 /* ViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ViewController.m; sourceTree = "<group>"; };
+		DE9471DB2FADAFD0008D5A40 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		DE9471DE2FADAFD0008D5A40 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		DE9471E02FADAFD0008D5A40 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		DE9471E12FADAFD0008D5A40 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		DE9471E32FADAFD0008D5A40 /* pgEDRAgent.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = pgEDRAgent.entitlements; sourceTree = "<group>"; };
+		DE9471E82FADAFD0008D5A40 /* pgEDRAgentTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = pgEDRAgentTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		DE9471EC2FADAFD0008D5A40 /* pgEDRAgentTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = pgEDRAgentTests.m; sourceTree = "<group>"; };
+		DE9471EE2FADAFD0008D5A40 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		DE9471F32FADAFD0008D5A40 /* pgEDRAgentUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = pgEDRAgentUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		DE9471F72FADAFD0008D5A40 /* pgEDRAgentUITests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = pgEDRAgentUITests.m; sourceTree = "<group>"; };
+		DE9471F92FADAFD0008D5A40 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		DE9471CF2FADAFCD008D5A40 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DE9471E52FADAFD0008D5A40 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DE9471F02FADAFD0008D5A40 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		DE9471C92FADAFCD008D5A40 = {
+			isa = PBXGroup;
+			children = (
+				DE9471D42FADAFCD008D5A40 /* pgEDRAgent */,
+				DE9471EB2FADAFD0008D5A40 /* pgEDRAgentTests */,
+				DE9471F62FADAFD0008D5A40 /* pgEDRAgentUITests */,
+				DE9471D32FADAFCD008D5A40 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DE9471D32FADAFCD008D5A40 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DE9471D22FADAFCD008D5A40 /* pgEDRAgent.app */,
+				DE9471E82FADAFD0008D5A40 /* pgEDRAgentTests.xctest */,
+				DE9471F32FADAFD0008D5A40 /* pgEDRAgentUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DE9471D42FADAFCD008D5A40 /* pgEDRAgent */ = {
+			isa = PBXGroup;
+			children = (
+				DE9471D52FADAFCD008D5A40 /* AppDelegate.h */,
+				DE9471D62FADAFCD008D5A40 /* AppDelegate.m */,
+				DE9471D82FADAFCD008D5A40 /* ViewController.h */,
+				DE9471D92FADAFCD008D5A40 /* ViewController.m */,
+				DE9471DB2FADAFD0008D5A40 /* Assets.xcassets */,
+				DE9471DD2FADAFD0008D5A40 /* Main.storyboard */,
+				DE9471E02FADAFD0008D5A40 /* Info.plist */,
+				DE9471E12FADAFD0008D5A40 /* main.m */,
+				DE9471E32FADAFD0008D5A40 /* pgEDRAgent.entitlements */,
+			);
+			path = pgEDRAgent;
+			sourceTree = "<group>";
+		};
+		DE9471EB2FADAFD0008D5A40 /* pgEDRAgentTests */ = {
+			isa = PBXGroup;
+			children = (
+				DE9471EC2FADAFD0008D5A40 /* pgEDRAgentTests.m */,
+				DE9471EE2FADAFD0008D5A40 /* Info.plist */,
+			);
+			path = pgEDRAgentTests;
+			sourceTree = "<group>";
+		};
+		DE9471F62FADAFD0008D5A40 /* pgEDRAgentUITests */ = {
+			isa = PBXGroup;
+			children = (
+				DE9471F72FADAFD0008D5A40 /* pgEDRAgentUITests.m */,
+				DE9471F92FADAFD0008D5A40 /* Info.plist */,
+			);
+			path = pgEDRAgentUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		DE9471D12FADAFCD008D5A40 /* pgEDRAgent */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DE9471FC2FADAFD0008D5A40 /* Build configuration list for PBXNativeTarget "pgEDRAgent" */;
+			buildPhases = (
+				DE9471CE2FADAFCD008D5A40 /* Sources */,
+				DE9471CF2FADAFCD008D5A40 /* Frameworks */,
+				DE9471D02FADAFCD008D5A40 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = pgEDRAgent;
+			productName = pgEDRAgent;
+			productReference = DE9471D22FADAFCD008D5A40 /* pgEDRAgent.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DE9471E72FADAFD0008D5A40 /* pgEDRAgentTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DE9471FF2FADAFD0008D5A40 /* Build configuration list for PBXNativeTarget "pgEDRAgentTests" */;
+			buildPhases = (
+				DE9471E42FADAFD0008D5A40 /* Sources */,
+				DE9471E52FADAFD0008D5A40 /* Frameworks */,
+				DE9471E62FADAFD0008D5A40 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DE9471EA2FADAFD0008D5A40 /* PBXTargetDependency */,
+			);
+			name = pgEDRAgentTests;
+			productName = pgEDRAgentTests;
+			productReference = DE9471E82FADAFD0008D5A40 /* pgEDRAgentTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		DE9471F22FADAFD0008D5A40 /* pgEDRAgentUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DE9472022FADAFD0008D5A40 /* Build configuration list for PBXNativeTarget "pgEDRAgentUITests" */;
+			buildPhases = (
+				DE9471EF2FADAFD0008D5A40 /* Sources */,
+				DE9471F02FADAFD0008D5A40 /* Frameworks */,
+				DE9471F12FADAFD0008D5A40 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DE9471F52FADAFD0008D5A40 /* PBXTargetDependency */,
+			);
+			name = pgEDRAgentUITests;
+			productName = pgEDRAgentUITests;
+			productReference = DE9471F32FADAFD0008D5A40 /* pgEDRAgentUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DE9471CA2FADAFCD008D5A40 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1240;
+				TargetAttributes = {
+					DE9471D12FADAFCD008D5A40 = {
+						CreatedOnToolsVersion = 12.4;
+					};
+					DE9471E72FADAFD0008D5A40 = {
+						CreatedOnToolsVersion = 12.4;
+						TestTargetID = DE9471D12FADAFCD008D5A40;
+					};
+					DE9471F22FADAFD0008D5A40 = {
+						CreatedOnToolsVersion = 12.4;
+						TestTargetID = DE9471D12FADAFCD008D5A40;
+					};
+				};
+			};
+			buildConfigurationList = DE9471CD2FADAFCD008D5A40 /* Build configuration list for PBXProject "pgEDRAgent" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = DE9471C92FADAFCD008D5A40;
+			productRefGroup = DE9471D32FADAFCD008D5A40 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DE9471D12FADAFCD008D5A40 /* pgEDRAgent */,
+				DE9471E72FADAFD0008D5A40 /* pgEDRAgentTests */,
+				DE9471F22FADAFD0008D5A40 /* pgEDRAgentUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		DE9471D02FADAFCD008D5A40 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DE9471DC2FADAFD0008D5A40 /* Assets.xcassets in Resources */,
+				DE9471DF2FADAFD0008D5A40 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DE9471E62FADAFD0008D5A40 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DE9471F12FADAFD0008D5A40 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		DE9471CE2FADAFCD008D5A40 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DE9471DA2FADAFCD008D5A40 /* ViewController.m in Sources */,
+				DE9471E22FADAFD0008D5A40 /* main.m in Sources */,
+				DE9471D72FADAFCD008D5A40 /* AppDelegate.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DE9471E42FADAFD0008D5A40 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DE9471ED2FADAFD0008D5A40 /* pgEDRAgentTests.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DE9471EF2FADAFD0008D5A40 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DE9471F82FADAFD0008D5A40 /* pgEDRAgentUITests.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		DE9471EA2FADAFD0008D5A40 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DE9471D12FADAFCD008D5A40 /* pgEDRAgent */;
+			targetProxy = DE9471E92FADAFD0008D5A40 /* PBXContainerItemProxy */;
+		};
+		DE9471F52FADAFD0008D5A40 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DE9471D12FADAFCD008D5A40 /* pgEDRAgent */;
+			targetProxy = DE9471F42FADAFD0008D5A40 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		DE9471DD2FADAFD0008D5A40 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				DE9471DE2FADAFD0008D5A40 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		DE9471FA2FADAFD0008D5A40 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		DE9471FB2FADAFD0008D5A40 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		DE9471FD2FADAFD0008D5A40 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = pgEDRAgent/pgEDRAgent.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = UWH45U6EC9;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = pgEDRAgent/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = pribit.com.pgEDRAgent;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		DE9471FE2FADAFD0008D5A40 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = pgEDRAgent/pgEDRAgent.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = UWH45U6EC9;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = pgEDRAgent/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = pribit.com.pgEDRAgent;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		DE9472002FADAFD0008D5A40 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = UWH45U6EC9;
+				INFOPLIST_FILE = pgEDRAgentTests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				PRODUCT_BUNDLE_IDENTIFIER = pribit.com.pgEDRAgentTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/pgEDRAgent.app/Contents/MacOS/pgEDRAgent";
+			};
+			name = Debug;
+		};
+		DE9472012FADAFD0008D5A40 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = UWH45U6EC9;
+				INFOPLIST_FILE = pgEDRAgentTests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				PRODUCT_BUNDLE_IDENTIFIER = pribit.com.pgEDRAgentTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/pgEDRAgent.app/Contents/MacOS/pgEDRAgent";
+			};
+			name = Release;
+		};
+		DE9472032FADAFD0008D5A40 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = UWH45U6EC9;
+				INFOPLIST_FILE = pgEDRAgentUITests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = pribit.com.pgEDRAgentUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_TARGET_NAME = pgEDRAgent;
+			};
+			name = Debug;
+		};
+		DE9472042FADAFD0008D5A40 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = UWH45U6EC9;
+				INFOPLIST_FILE = pgEDRAgentUITests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = pribit.com.pgEDRAgentUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_TARGET_NAME = pgEDRAgent;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		DE9471CD2FADAFCD008D5A40 /* Build configuration list for PBXProject "pgEDRAgent" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DE9471FA2FADAFD0008D5A40 /* Debug */,
+				DE9471FB2FADAFD0008D5A40 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DE9471FC2FADAFD0008D5A40 /* Build configuration list for PBXNativeTarget "pgEDRAgent" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DE9471FD2FADAFD0008D5A40 /* Debug */,
+				DE9471FE2FADAFD0008D5A40 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DE9471FF2FADAFD0008D5A40 /* Build configuration list for PBXNativeTarget "pgEDRAgentTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DE9472002FADAFD0008D5A40 /* Debug */,
+				DE9472012FADAFD0008D5A40 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DE9472022FADAFD0008D5A40 /* Build configuration list for PBXNativeTarget "pgEDRAgentUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DE9472032FADAFD0008D5A40 /* Debug */,
+				DE9472042FADAFD0008D5A40 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = DE9471CA2FADAFCD008D5A40 /* Project object */;
+}
